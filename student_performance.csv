@@ -1,0 +1,16 @@
+ID,Name,Age,Course,Marks,Attendance,City,Grade,Result
+101,Rahul,20,CSE,85,92,Delhi,A,Pass
+102,Priya,21,CSE,78,88,Mumbai,B,Pass
+103,Aman,20,ECE,91,95,Chandigarh,A+,Pass
+104,Neha,22,CSE,67,76,Delhi,C,Pass
+105,Arjun,21,ME,74,82,Pune,B,Pass
+106,Simran,20,ECE,88,94,Amritsar,A,Pass
+107,Karan,22,CSE,59,68,Jaipur,C,Pass
+108,Riya,21,IT,95,97,Delhi,A+,Pass
+109,Aditya,20,IT,81,89,Mumbai,A,Pass
+110,Ananya,21,CSE,72,79,Chandigarh,B,Pass
+111,Vikram,22,ME,63,73,Delhi,C,Pass
+112,Ishita,20,ECE,89,91,Pune,A,Pass
+113,Rohit,21,IT,76,85,Jaipur,B,Pass
+114,Mehak,20,CSE,93,96,Amritsar,A+,Pass
+115,Kabir,22,ME,69,78,Mumbai,C,Pass
